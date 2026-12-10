@@ -12,6 +12,9 @@
     "allure:open": "allure open ./reports/allure-report",
     "allure:serve": "allure serve ./reports/allure-results",
     "allure:clean": "rm -rf ./reports/allure-results ./reports/allure-report",
+    "test:report": "allure generate ./reports/allure-results --clean -o ./reports/allure-report",
+    "report:open": "allure open ./reports/allure-report",
+    "report:serve": "allure serve ./reports/allure-results",
     "wdio": "wdio run ./wdio.conf.js"
   },
   "devDependencies": {

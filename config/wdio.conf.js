@@ -35,8 +35,14 @@ export const config = {
         'spec',
         ['allure', {
             outputDir: './reports/allure-results',
-            disableWebdriverStepsReporting: true,
-            disableWebdriverScreenshotsReporting: false
+            disableWebdriverStepsReporting: false,
+            disableWebdriverScreenshotsReporting: false,
+            addConsoleLogs: true,
+            reportedEnvironmentVars: {
+                Browser: 'Chrome',
+                Environment: 'SauceDemo',
+                Framework: 'WebdriverIO'
+        }
         }]
     ],
 
