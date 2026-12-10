@@ -1,4 +1,3 @@
-
 ---
 name: git-commit-push
 description: "Review Git changes, run tests, create conventional commits, and push changes to the remote branch."
@@ -26,15 +25,15 @@ AI-assisted testing project.
 
 ### 2. Review changes
 
-- Run `git diff`.
-- Run `git diff --cached` to inspect staged changes.
+- Run `git diff`.P
+- Run `git diff --cached` to inspect staged changes.P
 - Review untracked files individually.
 - Understand the purpose of each change.
 - Identify unrelated changes that should not be included.
 
 ### 3. Security checks
 
-Never commit:
+Never commit:P
 - `.env` or files containing credentials.
 - API keys, access tokens, passwords, or secrets.
 - `node_modules/`.
