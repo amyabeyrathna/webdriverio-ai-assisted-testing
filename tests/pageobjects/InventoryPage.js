@@ -43,8 +43,25 @@ class InventoryPage {
         return $('[data-test="add-to-cart-sauce-labs-backpack"]');
     }
 
+    get addBikeLightButton() {
+        return $('[data-test="add-to-cart-sauce-labs-bike-light"]');
+    }
+
     async addBackpackToCart() {
         await this.addBackpackButton.click();
+    }
+
+    async addBikeLightToCart() {
+        await this.addBikeLightButton.click();
+    }
+
+    async clearCart() {
+        let removeButtons = await $$('[data-test="inventory-item"] [data-test^="remove-"]');
+
+        while (removeButtons.length > 0) {
+            await removeButtons[0].click();
+            removeButtons = await $$('[data-test="inventory-item"] [data-test^="remove-"]');
+        }
     }
 
     async openCart() {

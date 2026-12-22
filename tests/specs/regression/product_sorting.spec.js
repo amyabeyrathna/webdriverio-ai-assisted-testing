@@ -1,8 +1,8 @@
 import { expect } from 'expect-webdriverio';
-import { ENV } from '../../config/env.js';
-import LoginPage from '../pageobjects/LoginPage.js';
-import InventoryPage from '../pageobjects/InventoryPage.js';
-import Helper from '../../utils/Helper.js';
+import { ENV } from '../../../config/env.js';
+import LoginPage from '../../pageobjects/LoginPage.js';
+import InventoryPage from '../../pageobjects/InventoryPage.js';
+import Helper from '../../../utils/Helper.js';
 
 const sortingScenarios = [
     {

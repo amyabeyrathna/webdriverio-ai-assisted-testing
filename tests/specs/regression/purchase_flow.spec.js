@@ -1,9 +1,9 @@
 import { expect } from 'expect-webdriverio';
-import { ENV } from '../../config/env.js';
-import LoginPage from '../pageobjects/LoginPage.js';
-import InventoryPage from '../pageobjects/InventoryPage.js';
-import CartPage from '../pageobjects/CartPage.js';
-import CheckoutPage from '../pageobjects/CheckoutPage.js';
+import { ENV } from '../../../config/env.js';
+import LoginPage from '../../pageobjects/LoginPage.js';
+import InventoryPage from '../../pageobjects/InventoryPage.js';
+import CartPage from '../../pageobjects/CartPage.js';
+import CheckoutPage from '../../pageobjects/CheckoutPage.js';
 
 describe('SauceDemo purchase flow', () => {
     before(async () => {
