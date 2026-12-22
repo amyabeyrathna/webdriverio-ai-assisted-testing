@@ -1,8 +1,8 @@
 import { expect } from 'expect-webdriverio';
-import { ENV } from '../../config/env.js';
-import LoginPage from '../pageobjects/LoginPage.js';
-import InventoryPage from '../pageobjects/InventoryPage.js';
-import USERS from '../../data/users.js';
+import { ENV } from '../../../config/env.js';
+import LoginPage from '../../pageobjects/LoginPage.js';
+import InventoryPage from '../../pageobjects/InventoryPage.js';
+import USERS from '../../../data/users.js';
 
 describe('SauceDemo login', () => {
     beforeEach(async () => {

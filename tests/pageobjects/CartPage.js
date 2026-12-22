@@ -7,8 +7,20 @@ class CartPage {
         return $('[data-test="inventory-item"]');
     }
 
+    get cartItems() {
+        return $$('[data-test="inventory-item"]');
+    }
+
+    get itemNames() {
+        return $$('[data-test="inventory-item-name"]');
+    }
+
     get backpackName() {
         return $('[data-test="inventory-item-name"]');
+    }
+
+    get removeBackpackButton() {
+        return $('[data-test="remove-sauce-labs-backpack"]');
     }
 
     get backpackPrice() {
@@ -25,6 +37,14 @@ class CartPage {
 
     async proceedToCheckout() {
         await this.checkoutButton.click();
+    }
+
+    async getItemNames() {
+        return this.itemNames.map((item) => item.getText());
+    }
+
+    async removeBackpackFromCart() {
+        await this.removeBackpackButton.click();
     }
 }
 

@@ -197,3 +197,26 @@ Summarize the coverage across positive, negative, boundary, edge, and integratio
 - Verify that a user cannot access protected pages without authentication.
 
 Use this example as a reference for the expected level of detail, not as a limitation on the scenarios generated for other requirements.
+
+
+## Integration with Test Automation Generator
+
+1. Present the generated test cases to the user.
+2. Ask the user:
+   "Would you like me to save these test cases to the .github/docs/test-cases/ folder?"
+3. Wait for the user's confirmation before creating or modifying any files.
+4. If the user agrees:
+   - Create the `.github/docs/test-cases/` directory if it does not exist.
+   - Save the test cases as a Markdown file.
+   - Use a descriptive filename based on the feature, such as:
+     - `login-test-cases.md`
+     - `product-sorting-test-cases.md`
+     - `shopping-cart-test-cases.md`
+5. If a file with the same name already exists, read it and ask before overwriting it.
+6. After saving, provide the exact file path.
+7. Tell the user they can review and modify the file before generating automation.
+8. If the user declines, do not create or modify any files.
+
+Do not generate automation code as part of this skill.
+
+The `test-automation-generator` skill will use the saved and updated test-case file when the user invokes it.
